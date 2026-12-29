@@ -1,7 +1,1 @@
-streamlit
-pandas
-numpy
-scikit-learn
-joblib
-xgboost
-lightgbm
+-r car_price_app/requirements.txt
